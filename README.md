@@ -27,7 +27,7 @@ Buat database mysql bernama chatbotline (bisa di custom)
 <img src="assets/create_database.png" width="90%">
 <p>
 
-kita edit dulu .flaskenv
+salin `.flaskenv.example` menjadi `.flaskenv`, lalu edit isinya
 
 <p align="center">
 <img src="assets/flask_env.png" width="90%">
